@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="wisnu: The important thing is not to stop questioning. Cinematic title card: a black hole whose accretion disk is drawn from 66 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="wisnu: The important thing is not to stop questioning. Cinematic title card: a black hole whose accretion disk is drawn from 82 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -13,7 +13,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 66 contributions in the last 12 months, 18 active days, longest streak 3 days, 0 stars, 9 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 82 contributions in the last 12 months, 19 active days, longest streak 3 days, 0 stars, 9 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -31,7 +31,7 @@
 
 #### Flight log
 
-- `MSN-01` **[ProgramingTask](https://github.com/zenivish/ProgramingTask)** · Repository ini berisi kumpulan tugas dan latihan pemrograman Java selama perkuliahan Dasar Pemrograman di Program Studi Teknik Informatika, Politeknik Negeri Malang.  
+- `MSN-01` **[ProgramingTask](https://github.com/zenivish/ProgramingTask)** · This repository contains a collection of programming assignments and exercises from courses taken within the Informatics Engineering study program at the State Polytechnic of Malang.  
   <sub>Java</sub>
 
 <p align="center">
