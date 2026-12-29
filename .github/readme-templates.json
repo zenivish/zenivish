@@ -1,0 +1,32 @@
+{
+  "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
+  "version": 1,
+  "template": "breakdown",
+  "readmeSha": "c8483828d7aefa3c7874bd5a12afc1562a9c5281",
+  "fields": {
+    "name": "wisnu",
+    "headline": "The important thing is not to stop questioning.",
+    "location": "Malang city",
+    "intro": "",
+    "now": "",
+    "website": "",
+    "email": "zenivish@gmail.com",
+    "links": [
+      {
+        "id": "instagram",
+        "value": "https://www.instagram.com/elwisnu/"
+      },
+      {
+        "id": "linkedin",
+        "value": "https://www.linkedin.com/in/mohammad-wisnu-08873b400/"
+      }
+    ],
+    "sponsorBadge": true,
+    "featured": [
+      "mas-rudex",
+      "ProgramingTask"
+    ],
+    "sponsorWall": false,
+    "templateData": {}
+  }
+}
