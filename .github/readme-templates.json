@@ -1,12 +1,12 @@
 {
   "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
   "version": 1,
-  "template": "breakdown",
-  "readmeSha": "4975bfa5ac6bfe419105ef17f939ac90e1011e81",
+  "template": "singularity",
+  "readmeSha": "9aff52e141ade6e7564b6968bab1e4e31f5b66c7",
   "fields": {
     "name": "wisnu",
     "headline": "The important thing is not to stop questioning.",
-    "location": "Malang city",
+    "location": "Malang, Indonesia",
     "intro": "",
     "now": "",
     "website": "",
