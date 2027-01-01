@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="wisnu: The important thing is not to stop questioning. Cinematic title card: a black hole whose accretion disk is drawn from 154 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="wisnu: The important thing is not to stop questioning. Cinematic title card: a black hole whose accretion disk is drawn from 155 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -13,7 +13,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 154 contributions in the last 12 months, 27 active days, longest streak 7 days, 7 stars, 12 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 155 contributions in the last 12 months, 27 active days, longest streak 7 days, 7 stars, 12 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
