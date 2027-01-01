@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-hero-dark.svg">
-  <img alt="wisnu: The important thing is not to stop questioning. A visual-effects shot breakdown: a city with one tower for every day of the last year, as tall as that day was busy, shown as wireframe, clay, normals and depth passes and then the final sunset beauty pass, with the name as the title. 144 contributions on 26 active days." src="./assets/breakdown-hero-light.svg" width="100%">
+  <img alt="wisnu: The important thing is not to stop questioning. A visual-effects shot breakdown: a city with one tower for every day of the last year, as tall as that day was busy, shown as wireframe, clay, normals and depth passes and then the final sunset beauty pass, with the name as the title. 149 contributions on 27 active days." src="./assets/breakdown-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -13,7 +13,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/breakdown-script-dark.svg">
-  <img alt="Comp script: the last year is the background plate, frames 1001 to 1365, with mas-rudex, ProgramingTask merged over it, then graded, written out as v026 and viewed. Render log: 144 contributions on 26 active days, longest streak 6 days, longest break 145 days, peak day December 28 with 23, 12 followers, 6 stars, on GitHub since 2026. Languages: Rust 28%, Svelte 27%, Java 13%, TypeScript 12%, Python 8%, JavaScript 5%." src="./assets/breakdown-script-light.svg" width="100%">
+  <img alt="Comp script: the last year is the background plate, frames 1001 to 1365, with mas-rudex, SamsiPDF, OrderFlow, ProgramingTask merged over it, then graded, written out as v027 and viewed. Render log: 149 contributions on 27 active days, longest streak 7 days, longest break 145 days, peak day December 28 with 23, 12 followers, 7 stars, on GitHub since 2026. Languages: Rust 26%, Svelte 25%, TypeScript 17%, Java 12%, Python 7%, JavaScript 5%." src="./assets/breakdown-script-light.svg" width="100%">
 </picture>
 </p>
 
@@ -23,7 +23,7 @@
 - **The shot:** one tower per day of the last 12 months and one row per week, laid out like the contribution calendar (Sunday on the left). A tower is as tall as that day was busy, relative to your busiest day. This week is nearest the camera; the oldest week recedes toward the sun.
 - **The passes:** wireframe, clay, normals and depth are the render passes a CG artist checks before a shot goes out. The hero wipes through them to the final beauty pass, the way a breakdown reel does.
 - **The timeline:** one frame per day, from frame 1001 (where shots start) to 1365. Bar heights are daily contributions, and the diamond marks your busiest day.
-- **Comp script:** the year is the background plate. Featured repositories are Read nodes merged over it, each with a material preview in its language colour. The result is graded, then written out as version v026: one version for every active day.
+- **Comp script:** the year is the background plate. Featured repositories are Read nodes merged over it, each with a material preview in its language colour. The result is graded, then written out as version v027: one version for every active day.
 - **Colour chart:** language share by bytes across public repositories, above a grey ramp.
 - **The end card:** an on-set lighting reference kit, with a grey ball, a chrome ball reflecting the shot's sunset and a colour chart.
 
@@ -34,11 +34,15 @@
 #### Credits
 
 - **[mas-rudex](https://github.com/zenivish/mas-rudex)** · Agenda kuliah offline untuk Windows dan Android. Atur jadwal, tugas dan laporan tanpa akun. Dibuat dengan Tauri, Rust, Svelte dan SQLite.  
-  <sub>Rust · ★ 6</sub>
+  <sub>Rust · ★ 7</sub>
+- **[SamsiPDF](https://github.com/zenivish/SamsiPDF)** · Aplikasi desktop Windows untuk mengolah PDF secara lokal dengan Tauri, Rust, dan React.  
+  <sub>TypeScript</sub>
+- **[OrderFlow](https://github.com/zenivish/OrderFlow)** · OrderFlow mengubah pesan pembeli berbahasa Indonesia menjadi draf pesanan. Admin toko bisa memeriksa varian, jumlah, dan harga sebelum menyetujui pesanan. Coba demo lokal dengan dua katalog dan simulasi konfirmasi.  
+  <sub>Python</sub>
 - **[ProgramingTask](https://github.com/zenivish/ProgramingTask)** · This repository contains a collection of programming assignments and exercises from courses taken within the Informatics Engineering study program at the State Polytechnic of Malang.  
   <sub>Java</sub>
 
-**Toolkit:** Rust · Svelte · Java · TypeScript
+**Toolkit:** Rust · Svelte · TypeScript · Java
 
 <p align="center">
 <picture>

@@ -2,7 +2,7 @@
   "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
   "version": 1,
   "template": "breakdown",
-  "readmeSha": "0d5b9837ac0873cedc96a8d9cd044505a64d2f40",
+  "readmeSha": "4975bfa5ac6bfe419105ef17f939ac90e1011e81",
   "fields": {
     "name": "wisnu",
     "headline": "The important thing is not to stop questioning.",
@@ -24,6 +24,8 @@
     "sponsorBadge": true,
     "featured": [
       "mas-rudex",
+      "SamsiPDF",
+      "OrderFlow",
       "ProgramingTask"
     ],
     "sponsorWall": false,
