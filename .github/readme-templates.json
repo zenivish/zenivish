@@ -2,7 +2,7 @@
   "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
   "version": 1,
   "template": "singularity",
-  "readmeSha": "1280acd8968f1b5e6d518cf3eb6f8f5870c2a43a",
+  "readmeSha": "87e56e2ad6e51b1493f5c61e38ce08b15f427750",
   "fields": {
     "name": "wisnu",
     "headline": "The important thing is not to stop questioning.",
