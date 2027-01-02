@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="wisnu: The important thing is not to stop questioning. Cinematic title card: a black hole whose accretion disk is drawn from 155 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="wisnu: The important thing is not to stop questioning. Cinematic title card: a black hole whose accretion disk is drawn from 159 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -13,7 +13,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 155 contributions in the last 12 months, 27 active days, longest streak 7 days, 7 stars, 12 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 159 contributions in the last 12 months, 27 active days, longest streak 7 days, 9 stars, 12 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -34,9 +34,9 @@
 - `MSN-01` **[mas-rudex](https://github.com/zenivish/mas-rudex)** · Agenda kuliah offline untuk Windows dan Android. Atur jadwal, tugas dan laporan tanpa akun. Dibuat dengan Tauri, Rust, Svelte dan SQLite.  
   <sub>Rust · ★ 7</sub>
 - `MSN-02` **[SamsiPDF](https://github.com/zenivish/SamsiPDF)** · Aplikasi desktop Windows untuk mengolah PDF secara lokal dengan Tauri, Rust, dan React.  
-  <sub>TypeScript</sub>
+  <sub>TypeScript · ★ 1</sub>
 - `MSN-03` **[OrderFlow](https://github.com/zenivish/OrderFlow)** · OrderFlow mengubah pesan pembeli berbahasa Indonesia menjadi draf pesanan. Admin toko bisa memeriksa varian, jumlah, dan harga sebelum menyetujui pesanan. Coba demo lokal dengan dua katalog dan simulasi konfirmasi.  
-  <sub>Python</sub>
+  <sub>Python · ★ 1</sub>
 - `MSN-04` **[ProgramingTask](https://github.com/zenivish/ProgramingTask)** · This repository contains a collection of programming assignments and exercises from courses taken within the Informatics Engineering study program at the State Polytechnic of Malang.  
   <sub>Java</sub>
 
